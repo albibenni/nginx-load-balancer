@@ -1,0 +1,15 @@
+h1 {
+  background-color: lightblue;
+  color: red;
+  text-align: center;
+  padding: 20px;
+  border: 2px solid black;
+}
+
+li {
+  font-size: 18px;
+  margin: 5px 0;
+  color: green;
+  list-style-type: square;
+  font-family: Arial, sans-serif;
+}
